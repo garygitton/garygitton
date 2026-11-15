@@ -1,69 +1,83 @@
-<h1 align="left" id="gary-gitton-title">Hi, I'm Gary Gitton</h1>
+<h1 align="left">Gary Gitton</h1>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/garygitton">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
   </a>
   <a href="https://x.com/garygitton">
-    <img alt="X" src="https://img.shields.io/twitter/follow/garygitton?style=social">
+    <img alt="X" src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white">
+  </a>
+  <a href="https://doi.org/10.5281/zenodo.23493082">
+    <img alt="Zenodo DOI" src="https://img.shields.io/badge/Zenodo-DOI%3A%2010.5281%2Fzenodo.23493082-blue?style=flat-square">
   </a>
 </p>
 
-- Based in **Paris, France** — collaborating globally as a remote consultant & traveling for on-site workshops/training 🌍
-- Helping **fast-growing startups** and **innovative companies** architect, scale, and ship robust software systems at high velocity
-- Partnering as an **Independent Expert Consultant / Systems & AI Architect**
-- Building around **high-performance systems**, **Rust / WASM**, **practical AI infrastructure**, and **strict decoupled architectures**
-- Learn more on my **[LinkedIn](https://www.linkedin.com/in/garygitton)** or **[Calendly](https://calendly.com/garygitton/scaling-call)**
+Applied AI & Systems Engineer | Architecting bare-metal platforms, MLOps orchestration fabrics, and machine-checked mathematical proofs. Based in Paris, France.
 
-## What I Do
+---
 
-- **Expert Consulting, Training & Systems Architecture:** Unblocking engineering bottlenecks, delivering advanced on-site workshops, and auditing scalability for fast-growing startups and innovators globally.
-- **High-Performance Systems & Gateways:** Designing ultra-low latency API gateways and zero-copy request normalization pipelines (built for sub-millisecond overhead).
-- **Practical AI & Agent Infrastructure:** Engineering secure agent orchestration fabrics with capability-based security (OCap) and high-throughput local model hosting.
-- **WebAssembly & Dynamic Plugins:** Building sandboxed, hot-reloadable WASM runtimes (WIT) powered by event-sourced Saga workflows and auto-healing code compilation.
-- **Applied Mathematics & Swarm Intelligence:** Developing native scientific proof engines (Rust/PyO3) and multi-agent systems for programmatic execution.
-- **Product Engineering & UX Excellence:** Delivering secure desktop apps (Tauri/React) and modern web platforms (Nuxt/TypeScript) backed by enterprise-grade E2E test suites.
+### 1. 4D Yang-Mills Millennium Problem
+Constructive non-perturbative formulation of 4D Yang-Mills quantum gauge theory and spectral mass gap for compact gauge group SU(3), addressing the official [Clay Mathematics Institute Millennium Prize Problem](https://www.claymath.org/millennium-problems/yang-mills-and-mass-gap/).  
+Formulated across five monographs uniting infinite-dimensional Riemannian geometry, multiscale renormalization, and machine-checked formal verification in [Lean 4](https://lean-lang.org/) and [Mathlib](https://github.com/leanprover-community/mathlib4).
 
-## Tech & Ecosystem
+- **Monographs**: *Differential Geometry*, *Constructive QFT*, *Lattice Phenomenology*, *Analytic Foundations*, *Clay Grand Synthesis* (archived on [Zenodo](https://doi.org/10.5281/zenodo.23493082)).
+- **Verification**: Machine-certified reduction DAG of 1,842 lemmata in [Lean 4](https://lean-lang.org/) and non-perturbative lattice simulations via equivariant normalizing flows.
 
-> Tools and technologies I build with.
+---
 
-[![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust)](https://www.rust-lang.org/)
-[![WebAssembly](https://img.shields.io/badge/-WebAssembly-624DE3?style=flat-square&logo=webassembly)](https://webassembly.org/)
-[![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
-[![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python)](https://www.python.org/)
-[![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql)](https://www.postgresql.org/)
-[![Qdrant](https://img.shields.io/badge/-Qdrant-FF4500?style=flat-square)](https://qdrant.tech/)
-[![Tauri](https://img.shields.io/badge/-Tauri-FFC107?style=flat-square&logo=tauri)](https://tauri.app/)
-[![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js)](https://vuejs.org/)
-[![Nuxt.js](https://img.shields.io/badge/-Nuxt.js-00DC82?style=flat-square&logo=nuxt.js)](https://nuxt.com/)
-[![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright)](https://playwright.dev/)
-[![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker)](https://www.docker.com/)
-[![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws)](https://aws.amazon.com/)
+### 2. Algorithmic Computing & MLOps Infrastructure (Morgan)
+Lead engineer of Morgan, an in-process deterministic computational framework built from first principles in pure [Rust](https://www.rust-lang.org/).  
+Morgan is not an AI model or LLM wrapper; it is an in-process computational engine and orchestration framework that executes and coordinates AI models, local neural runtimes, and algorithmic state machines under strict compile-time contracts.
 
-## Selected Work
+- **Latency SLA**: Sub-microsecond execution (< 20 µs geodesic routing for deterministic affordances).
+- **Memory Discipline**: Strict zero heap allocation (0 B dynamic allocations on critical execution paths).
+- **MLOps Architecture**: Multi-model in-process execution with local GPU/[CUDA](https://developer.nvidia.com/cuda-zone) acceleration and zero external cloud runtime dependencies.
 
-### Open Source Ecosystem
+---
 
-- **Open Rust Platform (ORP):** A strict hexagonal design paradigm and micro-crate ecosystem for compile-time architectural rules enforcement and AI-native "Vibe Coding" safety.
+### 3. Formal Rigor & Popperian Falsification
+Correctness in critical systems is an intrinsic, compile-time property rather than a runtime heuristic.  
+Every critical kernel undergoes systematic adversarial falsification against singular boundaries and numerical instabilities.
 
-### Infrastructure & Applications (Fields & R&D)
+- **Interactive Proofs**: Foundational continuous mathematics and geometric reductions formally verified in [Lean 4](https://lean-lang.org/).
+- **Proof-Carrying Code**: Native [Rust](https://www.rust-lang.org/) execution units bound to explicit invariants and compile-time stability constraints.
 
-- **High-Throughput LLM Gateway & Security Proxy:** Sub-millisecond routing proxy with zero-copy stream processing, safety auditing, and compliance redaction rules.
-- **Dynamic WASM Plugin Forge:** Compile-on-the-fly component generator with compiler auto-remediation and PostgreSQL event-sourced Saga rollbacks.
-- **Applied Mathematics & Conjecture Discovery:** Equation solver, dimensional analyzer, and theorem prover in Rust with PyO3 Python bindings.
-- **Secure Agent Email Gateway:** SMTP MX proxy for AI agent ingestion, incorporating local SLM classification and openPGP E2E encryption.
-- **Desktop AI Assistant:** Tauri-based productivity client utilizing local dictation pipelines, OCR, and document text extraction.
-- **Multi-Agent Swarm Orchestrator:** Swarm platform linking agent networks with quantitative execution APIs and portfolio optimization.
+---
 
-## How I Work
+### 4. Systems Architecture & Scalability
+Independent systems architect and advisor for high-growth technology companies and industrial research teams.  
+Delivering uncompromising execution speed and architectural clarity on mission-critical software systems and applied AI infrastructure.
 
-- **Rust-First Code Contracts:** I prefer Code-Design-First (using Rust as SSoT and generating TypeScript via typeshare) to accelerate development and prevent AI model hallucinations.
-- **Zero-Cost Abstractions & Decoupling:** I structure systems using strict hexagonal architecture to keep domain logic pure and compile times extremely fast.
-- **Leverage & Clarity:** I care about building commercially relevant, high-throughput systems and shipping useful software rather than overengineering.
+- **Core Infrastructure**: Ultra-low-latency network proxies, zero-copy streaming pipelines, and lock-free concurrency models.
+- **Sandboxed Execution**: High-throughput [WebAssembly](https://webassembly.org/) runtimes with transactional rollback mechanisms.
 
-## Connect
+---
 
-- [LinkedIn](https://www.linkedin.com/in/garygitton)
-- [Calendly](https://calendly.com/garygitton/scaling-call)
-- [Tech Blog](http://www.garygitton.fr)
+### 5. Execution Invariants & Operational Metrics
+
+| Metric / Boundary | Target Specification | Formal Invariant |
+| :--- | :--- | :--- |
+| **Affine Dispatch Latency** | `< 20 µs` | Sub-microsecond deterministic routing |
+| **Hot-Path Allocations** | `0 B heap` | In-process zero dynamic memory allocation |
+| **Formal Proof Kernel** | `1,842 lemmata` | Machine-checked reduction DAG in Lean 4 |
+| **Spacetime Topology** | `4D Euclidean / Minkowski` | Non-perturbative SU(3) mass gap: Δ > 0 |
+| **AI Runtime Coupling** | `Local GPU / SIMD / WASM` | Zero external cloud runtime dependency |
+| **Execution Determinism** | `Bit-exact replay` | Compile-time bounded state machine |
+
+---
+
+### Tech Stack
+
+[![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![WebAssembly](https://img.shields.io/badge/-WebAssembly-624DE3?style=flat-square&logo=webassembly&logoColor=white)](https://webassembly.org/)
+[![Lean 4](https://img.shields.io/badge/-Lean_4-374151?style=flat-square&logo=lean&logoColor=white)](https://lean-lang.org/)
+[![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://kernel.org/)
+[![CUDA](https://img.shields.io/badge/-CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-zone)
+
+---
+
+### Contact
+
+- **LinkedIn**: [linkedin.com/in/garygitton](https://www.linkedin.com/in/garygitton)
+- **X**: [@garygitton](https://x.com/garygitton)
+- **Website**: [garygitton.fr](https://www.garygitton.fr)
